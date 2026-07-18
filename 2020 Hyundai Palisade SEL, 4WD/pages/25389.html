@@ -1,0 +1,102 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>DTC Information and Inspection: DTC Detecting Condition — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html">Repair and Diagnosis</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Engine%20Performance/">Engine Performance</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Engine%20Performance/System/">System</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23610.html">Engine Control System Diagnosis (9 Of 9)</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23610.html#DTC%20P2610-00%3A%20ECM%2FPCM%20Internal%20Engine%20Off%20Timer%20Performance/">DTC P2610-00: ECM/PCM Internal Engine Off Timer Performance</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23610.html#DTC%20P2610-00%3A%20ECM%2FPCM%20Internal%20Engine%20Off%20Timer%20Performance/DTC%20Information%20and%20Inspection/">DTC Information and Inspection</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/25389.html">DTC Detecting Condition</a></div><div class="main"><h1>DTC Information and Inspection: DTC Detecting Condition</h1><div id="S15408556252022032500000"><a name="S154085562520220325000001"></a><table cellspacing="0" class="clsArticleTable">
+    <colgroup>
+      <col span="1" id="COL1" align="center">
+      <col span="1" id="COL2" align="center">
+      <col span="1" id="COL3" align="left">
+      <col span="1" id="COL4" align="left">
+    </colgroup>
+    <thead>
+      <tr class="clsTblHead">
+        <th colspan="2" valign="MIDDLE" align="center" class="clsCellNormal">Item</th>
+        <th valign="MIDDLE" align="center" class="clsCellNormal">Detecting Condition</th>
+        <th valign="MIDDLE" align="center" class="clsCellNormal">Possible Cause</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">DTC Strategy</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 1</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Check accuracy of time measurement during engine running by engine-off timer μC</li>
+          </ul>
+        </td>
+        <td valign="MIDDLE" rowspan="9" align="left" class="clsCellNormal">
+          <ol class="ARABICNUM">
+            <li>Poor Connector Connection</li>
+            <li>Faulty ECM</li>
+          </ol>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 2</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Check engine-off timer start increment during power latch</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">Enable Condition</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 1</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Engine speed during engine start is faster than 608 to 960 RPM</li>
+            <li>Elapsed time after engine starts is more than 3s</li>
+            <li>Battery voltage is 10V to 16V</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 2</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Battery voltage is between 10V and 16V</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">Threshold Value</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 1</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Time difference between engine-off timer time measurement (ES timer μC) and engine running timer (main μC timer) is greater than 35% + 10s</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 2</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Deviation of engine-off timers after ignition switch turned off is shorter than 2s</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">Diagnostic Time</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 1</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>60s</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Case 2</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Immediately</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" valign="MIDDLE" align="" class="clsCellNormal">MIL ON Condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>2 Driving Cycles</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>DTC Information And Inspection: DTC Detecting Condition — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/3.html">Repair and Diagnosis (Single Page)</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/3.html#Brakes/">Brakes</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/3.html#Brakes/Anti-Lock%20Brakes/">Anti-Lock Brakes</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23180.html">Abs Diagnosis (2 Of 2)</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23180.html#DTC%20C2402-01%3A%20Motor%20Electrical/">DTC C2402-01: Motor Electrical</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23180.html#DTC%20C2402-01%3A%20Motor%20Electrical/DTC%20Information%20And%20Inspection/">DTC Information And Inspection</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/5193.html">DTC Detecting Condition</a></div><div class="main"><h1>DTC Information And Inspection: DTC Detecting Condition</h1><div id="S00850374022022032500000"><a name="S008503740220220325000001"></a><table cellspacing="0" class="clsArticleTable">
+    <colgroup>
+      <col span="1" id="COL1" align="center">
+      <col span="1" id="COL2" align="center">
+      <col span="1" id="COL3" align="left">
+      <col span="1" id="COL4" align="left">
+    </colgroup>
+    <thead>
+      <tr class="clsTblHead">
+        <th colspan="2" valign="MIDDLE" align="center" class="clsCellNormal">Troubleshooting</th>
+        <th valign="MIDDLE" align="center" class="clsCellNormal">Condition</th>
+        <th valign="MIDDLE" align="center" class="clsCellNormal">Possible cause</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td colspan="2" valign="MIDDLE" align="center" class="clsCellNormal">Main action</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Monitor the voltage</li>
+          </ul>
+        </td>
+        <td valign="MIDDLE" rowspan="21" align="left" class="clsCellNormal">
+          <ol class="ARABICNUM">
+            <li>Poor contact in power supply circuit</li>
+            <li>Defected ESP (ESC) fuse</li>
+            <li>Defected ESP (ESC)</li>
+            <li>Excessive parking brake shoe gap</li>
+            <li>Faulty Battery</li>
+            <li>Blown fuse</li>
+          </ol>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="4" align="center" class="clsCellNormal">Case 1 (Motor Fuse Open)</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Threshold value</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>A failure is detected when the pump motor supply voltage is judged to be open for more than 500milliseconds.<ul class="DASH">
+                <li>Motor supply voltage is less than 80% of system voltage<p>--&gt; fault suspect, increase 60% counter</p>
+                </li>
+                <li>Motor supply voltage is less than 50% of system voltage<p>--&gt; increase 100% of counter, save fault</p>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Diagnosis time</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>500 milliseconds</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">MIL</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>ESP (ESC)/ABS/DBC/AVH warning lamps are activated.</li>
+          </ul><br>EBD/EPB warning lamps are not activated.</td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Reset condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Turn ignition switch OFF and ON.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="4" align="center" class="clsCellNormal">Case 2 (Motor run monitor)</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Threshold value</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Pump motor voltage is less than 3.0±0.5V for 160 milliseconds immediately after motor on.</li>
+            <li>Pump motor voltage is less than (V IGN - 4.0) V for 500 milliseconds while motor on.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Diagnosis time</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>160 milliseconds/500 milliseconds</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">MIL</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>ESP (ESC)/ABS/DBC/AVH warning lamps are activated.</li>
+          </ul><br>EBD/EPB warning lamps are not activated.</td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Reset condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>When ignition voltage is greater than 12.0V and normal status, after ignition switch turned OFF and back ON.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="4" align="center" class="clsCellNormal">Case 3 (Motor relay test)</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Threshold value</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>When motor voltage does not go up to High level after motor relay is turned on for 100us. After 10 times testing and if motor voltage does not reach high level, it detects motor relay actuation test failure.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Diagnosis time</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>50 milliseconds (after maximum 10 times active test)</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">MIL</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>ESP (ESC)/ABS/DBC/AVH warning lamps are activated.</li>
+          </ul><br>EBD/EPB warning lamps are not activated.</td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Reset condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>When ignition voltage is greater than 12.0V and normal status, after ignition switch turned OFF and back ON.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="4" align="center" class="clsCellNormal">Case 4 (Motor stop monitor)</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Threshold value</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>When motor voltage is over than 3.0 ± 0.5V for 2.5 seconds during pump motor is OFF status.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Diagnosis time</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>2.5 seconds</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">MIL</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>SP (ESC)/ABS/DBC/AVH warning lamps are activated.</li>
+          </ul><br>EBD/EPB warning lamps are not activated.</td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Reset condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>Turn ignition switch OFF and back ON.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" rowspan="4" align="center" class="clsCellNormal">Case 5 (Motor stall)</td>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Threshold value</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>If the motor voltage is not reach more than 3.0 ± 0.5V within 40 ms immediately after the change of the pump motor drive condition from On to Off, the active test is performed up to 3 times. If the voltage is not satisfied after the 3 times active testing, a failure is detected.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Diagnosis time</td>
+        <td valign="MIDDLE" align="left" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>40 milliseconds</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">MIL</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>ESP (ESC)/ABS/DBC/AVH warning lamps are activated.</li>
+          </ul><br>EBD/EPB warning lamps are not activated.</td>
+      </tr>
+      <tr>
+        <td valign="MIDDLE" align="center" class="clsCellNormal">Reset condition</td>
+        <td valign="MIDDLE" align="" class="clsCellNormal">
+          <ul class="BULLET">
+            <li>When normal after pump motor active test after ignition switch turned off and back on</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>

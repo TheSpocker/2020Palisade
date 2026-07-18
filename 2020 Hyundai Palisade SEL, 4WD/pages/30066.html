@@ -1,0 +1,505 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Ecu Update - ISG Active Condition Improvement (23-EE-003H) — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html">Repair and Diagnosis</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Quick%20Lookups/">Quick Lookups</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Quick%20Lookups/Technical%20Bulletins/">Technical Bulletins</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23493.html">Technical Service Bulletins</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/30014.html">Other Variant</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/30014.html#Engine%20Control%20Systems/">Engine Control Systems</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/30066.html">Ecu Update - ISG Active Condition Improvement (23-EE-003H)</a></div><div class="main"><h1>Ecu Update - ISG Active Condition Improvement (23-EE-003H)</h1><div class="other-warning other-variant"><b>WARNING:</b> This page is about the Palisade Limited, 4WD, which is a different variant/trim than selected.</div>Publication date: 2023-02-28<br>Reference number: 23-EE-003H<br><br><div id="bulletin" class="infoObjPrint articlePrintSelection">
+    <html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>ECU UPDATE - ISG ACTIVE CONDITION IMPROVEMENT</title>
+
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+  </head>
+  <body style="bgcolor:white; text:black; ">
+    <h2>ECU UPDATE - ISG ACTIVE CONDITION IMPROVEMENT</h2>
+    <h2>TECHNICAL SERVICE BULLETIN</h2>
+    <div id="idTecHead">Reference Number(s): 23-EE-003H, Date of Issue: 
+				February 28, 2023<br><table class="" cellspacing="0">
+        <tr>
+          <td class="clsTDescTitle">HYUNDAI:</td>
+          <td>2019-2020 Santa Fe (TMa); 2020-2022 Palisade (LX2)</td>
+        </tr>
+        <tr>
+          <td class="clsTDescTitle">GROUP:</td>
+          <td>Engine Electrical</td>
+        </tr>
+      </table>
+    </div><h3>DESCRIPTION</h3>
+    
+    <p>This bulletin provides information related to the ECU software update for improvement of:</p>
+    <ul class="DASH">
+      <li>ISG operation in relation to the battery SOH (State Of Health) condition will be removed</li>
+      <li>ISG engagement with satisfied battery SOC (State Of Charge) will remain</li>
+    </ul>
+    <p><span class="clsEmphBOLD">Applicable Vehicles: </span></p>
+    <ul class="BULLET">
+      <li>2019-2020MY Santa Fe (TMa) equipped with 2.0T-GDI, 2.4 GDI, and 8-speed Automatic Transmissions 2WD, AWD (VIN starts with &quot;5NM&quot;)</li>
+      <li>2020-2022MY Palisade (LX2) equipped with 3.8 GDI engines and 8-Speed Automatic Transmissions</li>
+    </ul><h3>GDS INFORMATION</h3>
+    <a name="S25002032392023031400000"></a><div class="clsTableTitle">GDS INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">Event #</th>
+          <th align="center" class="clsCellNormal">Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center" class="clsCellNormal"><span class="clsEmphBOLD">860 </span></td>
+          <td align="left" class="clsCellNormal"><span class="clsEmphBOLD">LX2 ECM UPGRADE - ISG ACTIVE CONDITION IMPROVEMENT (DELETE SOH CONDITION) </span></td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal"><span class="clsEmphBOLD">866 </span></td>
+          <td align="left" class="clsCellNormal"><span class="clsEmphBOLD">TMa ECM UPGRADE - ISG ACTIVE CONDITION IMPROVEMENT (DELETE SOH CONDITION) </span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="NOTE"><span class="NOTE_label">
+            NOTE:
+					</span><span><ul class="BULLET">
+          <li>Refer to TSB 15-GI-001 for additional tablet-based Mobile GDS ECU update information.</li>
+          <li>After the ECU Upgrade process shows 100% complete, <span class="clsEmphBOLD">cycle the ignition key to OFF for at least 30 seconds to reset the control unit </span>
+. This step is important for establishing normal powertrain communication and to prevent system errors.</li>
+          <li>Clear DTC(s) present after the ECU update.</li>
+          <li>Start engine to confirm proper operation of the vehicle.</li>
+        </ul></span></div>
+    <div class="WARNING"><span class="WARNING_label">
+									WARNING:
+								</span><span>GDS Vehicle Battery Voltage Warning:<br>If voltage is below 12 volts as per the GDS warning, then select <span class="clsEmphBOLD">Back </span>
+ and run the engine at least 15 minutes to reach an adequate battery state of charge to prevent ECU Update failure. Cycle the ignition <span class="clsEmphBOLD">OFF/ON </span>
+ before retrying ECU update again.<a name="1"></a><table cellspacing="0" class="clsArticleTable">
+          <colgroup></colgroup>
+          <tbody>
+            <tr>
+              <td valign="TOP" align="left" class="clsCellNormal">
+                <div class="imageHolder" id="container_G15546328">
+                  <div class="imageHeader"><a name="S00802503852023031400000"></a></div><img alt="G15546328" src="../images/G15546328.png" name="G15546328"><span class="imageCourtesyNote"></span></div>
+              </td>
+            </tr>
+          </tbody>
+        </table></span></div><h3>WARRANTY INFORMATION</h3>
+    <a name="S13671802442023031400000"></a><div class="clsTableTitle">WARRANTY INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">VEHICLE</th>
+          <th align="center" class="clsCellNormal">OP CODE</th>
+          <th align="center" class="clsCellNormal">OP NAME</th>
+          <th align="center" class="clsCellNormal">OP TIME</th>
+          <th align="center" class="clsCellNormal">CAUSAL PART</th>
+          <th align="center" class="clsCellNormal">NATURE</th>
+          <th align="center" class="clsCellNormal">CAUSE</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center" class="clsCellNormal">Palisade (LX2)</td>
+          <td align="center" class="clsCellNormal">39122F01</td>
+          <td align="center" class="clsCellNormal">ECU UPGRADE</td>
+          <td align="center" class="clsCellNormal">0.3 M/H</td>
+          <td align="center" class="clsCellNormal">39122-3LFN0</td>
+          <td align="center" class="clsCellNormal">I3T</td>
+          <td align="center" class="clsCellNormal">ZZ3</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">Santa Fe (TMa)</td>
+          <td align="center" class="clsCellNormal">39122F01</td>
+          <td align="center" class="clsCellNormal">ECU UPGRADE</td>
+          <td align="center" class="clsCellNormal">0.3 M/H</td>
+          <td align="center" class="clsCellNormal">39161-2GTD0 <span class="clsEmphBOLD">(2.0T) </span><br>39171-2GTC5 <span class="clsEmphBOLD">(2.4) </span></td>
+          <td align="center" class="clsCellNormal">I3T</td>
+          <td align="center" class="clsCellNormal">ZZ3</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="NOTE"><span class="NOTE_label">
+            NOTE:
+					</span><span>Normal warranty applies</span></div>
+    <div class="NOTE"><span class="NOTE_label">
+            NOTE:
+					</span><span>You must initially perform all GDS ECU Updates in Auto Mode.<br>If the ECU Update starts but then fails in Auto Mode, perform the update in Manual Mode to recover.</span></div><h3>ROM ID INFORMATION TABLE</h3>
+    
+    <ul class="BULLET">
+      <li>Verify the ECM ROM ID before updating the software. Refer to the table below.</li>
+      <li><span class="clsEmphBOLD">IMMO </span>
+ (O) = Start Stop Button</li>
+      <li><span class="clsEmphBOLD">NON IMMO </span>
+ (X) = Key Start</li>
+    </ul>
+    <p><span class="clsEmphBOLD">#860 </span></p><a name="S41868113402023031400000"></a><div class="clsTableTitle">ROM ID INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">VEH</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">TM</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">IMMO</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">MY</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">ECU P/N</th>
+          <th colspan="2" align="center" class="clsCellNormal">ROM ID</th>
+        </tr>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">OLD</th>
+          <th align="center" class="clsCellNormal">NEW</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td valign="MIDDLE" rowspan="20" align="center" class="clsCellNormal">Palisade (LX2) 3.8 GDI</td>
+          <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">O</td>
+          <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">20MY</td>
+          <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">39122-3LFN0</td>
+          <td align="center" class="clsCellNormal">LXLN8GMS_J0A</td>
+          <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">LXLN8GMS_K0P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXLN8GMS_K0A</td>
+        </tr>
+        <tr>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">X</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">20MY</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">39132-3LFN0</td>
+          <td align="" class="clsCellNormal">LXLN8GSS_J0A</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">LXLN8GSS_K0P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXLN8GSS_K0A</td>
+        </tr>
+        <tr>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">O</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">21MY</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">39122-3LFN1</td>
+          <td align="" class="clsCellNormal">LXMN8GMS_K0B</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">LXMN8GMS_N2P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXMN8GMS_K0C</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GMS_K0D</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GMS_K0E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GMS_K0F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GMS_N2A</td>
+        </tr>
+        <tr>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">X</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">21MY</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">39132-3LFN1</td>
+          <td align="" class="clsCellNormal">LXMN8GSS_K0B</td>
+          <td valign="MIDDLE" rowspan="6" align="" class="clsCellNormal">LXMN8GSS_N2P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXMN8GSS_K0C</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GSS_K0D</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GSS_K0E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GSS_K0F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">LXMN8GSS_N2A</td>
+        </tr>
+        <tr>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">O</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">22MY</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">39122-3LFN2</td>
+          <td align="" class="clsCellNormal">LXNN8GMS_S1A</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">LXNN8GMS_S1P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXNN8GMS_S1B</td>
+        </tr>
+        <tr>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">8AT</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">X</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">22MY</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">39132-3LFN2</td>
+          <td align="" class="clsCellNormal">LXNN8GSS_S1A</td>
+          <td valign="MIDDLE" rowspan="2" align="" class="clsCellNormal">LXNN8GSS_S1P</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LXNN8GSS_S1B</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><span class="clsEmphBOLD">#866 </span></p><a name="S42635801532023031400000"></a><div class="clsTableTitle">ROM ID INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th colspan="2" valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">VEH/ENGINE</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">TM</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">OPT</th>
+          <th valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">ECU P/N</th>
+          <th colspan="2" align="center" class="clsCellNormal">ROM ID</th>
+        </tr>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">OLD</th>
+          <th align="center" class="clsCellNormal">NEW</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td valign="MIDDLE" rowspan="24" align="center" class="clsCellNormal">Santa Fe (TMa)</td>
+          <td valign="MIDDLE" rowspan="24" align="center" class="clsCellNormal">2.0 T-GDI</td>
+          <td valign="MIDDLE" rowspan="24" align="center" class="clsCellNormal">8AT</td>
+          <td align="center" class="clsCellNormal">2WD (19MY)</td>
+          <td align="center" class="clsCellNormal">39160-2GTC0</td>
+          <td align="center" class="clsCellNormal">TMAJNC08RE5A<br>TMAJNC08RE5B<br>TMAJNC08RE5C<br>TMAJNC08RG1A<br>TMAJNC08RG1B<br>TMAJNC08RG1C<br>TMAJNC08RG1D</td>
+          <td align="center" class="clsCellNormal">TMAJNC08RG1E</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">AWD (19MY)</td>
+          <td align="center" class="clsCellNormal">39160-2GTD0</td>
+          <td align="center" class="clsCellNormal">TMAJNC08RE5A<br>TMAJNC08RE5B<br>TMAJNC08RE5C<br>TMAJNC08RG1A<br>TMAJNC08RG1B<br>TMAJNC08RG1C<br>TMAJNC08RG1D</td>
+          <td align="center" class="clsCellNormal">TMAJNC08RG1E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">2WD (19MY)</td>
+          <td align="" class="clsCellNormal">39162-2GTC0</td>
+          <td align="" class="clsCellNormal">TMAJNC08ME5A<br>TMAJNC08ME5B<br>TMAJNC08ME5C<br>TMAJNC08MG1A<br>TMAJNC08MG1B<br>TMAJNC08MG1C<br>TMAJNC08MG1D</td>
+          <td align="" class="clsCellNormal">TMAJNC08MG1E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">AWD (19MY)</td>
+          <td align="" class="clsCellNormal">39162-2GTD0</td>
+          <td align="" class="clsCellNormal">TMAJNC08ME5A<br>TMAJNC08ME5B<br>TMAJNC08ME5C<br>TMAJNC08MG1A<br>TMAJNC08MG1B<br>TMAJNC08MG1C<br>TMAJNC08MG1D</td>
+          <td align="" class="clsCellNormal">TMAJNC08MG1E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV 2WD (19MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTC0</td>
+          <td align="" class="clsCellNormal">TMAJNC48SE2A<br>TMAJNC48SE2B<br>TMAJNC48SEAC<br>TMAJNC48SEAD<br>TMAJNC48SEAE<br>TMAJNC48SEAF<br>TMAJNC48SG1A<br>TMAJNC48SG1B<br>TMAJNC48SG1C<br>TMAJNC48SG1D<br>TMAJNC48SG1E</td>
+          <td align="" class="clsCellNormal">TMAJNC48SG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV AWD (19MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTD0</td>
+          <td align="" class="clsCellNormal">TMAJNC48SE2A<br>TMAJNC48SE2B<br>TMAJNC48SEAC<br>TMAJNC48SEAD<br>TMAJNC48SEAE<br>TMAJNC48SEAF<br>TMAJNC48SG1A<br>TMAJNC48SG1B<br>TMAJNC48SG1C<br>TMAJNC48SG1D<br>TMAJNC48SG1E</td>
+          <td align="" class="clsCellNormal">TMAJNC48SG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV 2WD (19MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTC5</td>
+          <td align="" class="clsCellNormal">TMAJNS48SE2A<br>TMAJNS48SE2B<br>TMAJNS48SEAC<br>TMAJNS48SEAD<br>TMAJNS48SEAE<br>TMAJNS48SEAF<br>TMAJNS48SG1A<br>TMAJNS48SG1B<br>TMAJNS48SG1C<br>TMAJNS48SG1D<br>TMAJNS48SG1E</td>
+          <td align="" class="clsCellNormal">TMAJNS48SG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV AWD (19MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTD5</td>
+          <td align="" class="clsCellNormal">TMAJNS48SE2A<br>TMAJNS48SE2B<br>TMAJNS48SEAC<br>TMAJNS48SEAD<br>TMAJNS48SEAE<br>TMAJNS48SEAF<br>TMAJNS48SG1A<br>TMAJNS48SG1B<br>TMAJNS48SG1C<br>TMAJNS48SG1D<br>TMAJNS48SG1E</td>
+          <td align="" class="clsCellNormal">TMAJNS48SG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV 2WD (19MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTE0</td>
+          <td align="" class="clsCellNormal">TMAJNC48NE2A<br>TMAJNC48NE2B<br>TMAJNC48NEAC<br>TMAJNC48NEAD<br>TMAJNC48NEAE<br>TMAJNC48NEAF<br>TMAJNC48NG1A<br>TMAJNC48NG1B<br>TMAJNC48NG1C<br>TMAJNC48NG1D<br>TMAJNC48NG1E</td>
+          <td align="" class="clsCellNormal">TMAJNC48NG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV AWD (19MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTF0</td>
+          <td align="" class="clsCellNormal">TMAJNC48NE2A<br>TMAJNC48NE2B<br>TMAJNC48NEAC<br>TMAJNC48NEAD<br>TMAJNC48NEAE<br>TMAJNC48NEAF<br>TMAJNC48NG1A<br>TMAJNC48NG1B<br>TMAJNC48NG1C<br>TMAJNC48NG1D<br>TMAJNC48NG1E</td>
+          <td align="" class="clsCellNormal">TMAJNC48NG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV 2WD (19MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTG0</td>
+          <td align="" class="clsCellNormal">TMAJNS48NE2A<br>TMAJNS48NE2B<br>TMAJNS48NEAC<br>TMAJNS48NEAD<br>TMAJNS48NEAE<br>TMAJNS48NEAF<br>TMAJNS48NG1A<br>TMAJNS48NG1B<br>TMAJNS48NG1C<br>TMAJNS48NG1D<br>TMAJNS48NG1E</td>
+          <td align="" class="clsCellNormal">TMAJNS48NG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV AWD (19MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTH0</td>
+          <td align="" class="clsCellNormal">TMAJNS48NE2A<br>TMAJNS48NE2B<br>TMAJNS48NEAC<br>TMAJNS48NEAD<br>TMAJNS48NEAE<br>TMAJNS48NEAF<br>TMAJNS48NG1A<br>TMAJNS48NG1B<br>TMAJNS48NG1C<br>TMAJNS48NG1D<br>TMAJNS48NG1E</td>
+          <td align="" class="clsCellNormal">TMAJNS48NG1F</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39160-2GTC1</td>
+          <td align="" class="clsCellNormal">TMAKNC08RG1A<br>TMAKNC08RG1B<br>TMAKNC08RG3A<br>TMAKNC08RG3B<br>TMAKNC08RG3C<br>TMAKNC08RG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC08RG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39160-2GTD1</td>
+          <td align="" class="clsCellNormal">TMAKNC08RG1A<br>TMAKNC08RG1B<br>TMAKNC08RG3A<br>TMAKNC08RG3B<br>TMAKNC08RG3C<br>TMAKNC08RG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC08RG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39162-2GTC1</td>
+          <td align="" class="clsCellNormal">TMAKNC08MG1A<br>TMAKNC08MG1B<br>TMAKNC08MG3A<br>TMAKNC08MG3B<br>TMAKNC08MG3C<br>TMAKNC08MG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC08MG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39162-2GTD1</td>
+          <td align="" class="clsCellNormal">TMAKNC08MG1A<br>TMAKNC08MG1B<br>TMAKNC08MG3A<br>TMAKNC08MG3B<br>TMAKNC08MG3C<br>TMAKNC08MG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC08MG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV 2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTC1</td>
+          <td align="" class="clsCellNormal">TMAKNC48SG1A<br>TMAKNC48SG1B<br>TMAKNC48SG1C<br>TMAKNC48SG3A<br>TMAKNC48SG3B<br>TMAKNC48SG3C<br>TMAKNC48SG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC48SG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTD1</td>
+          <td align="" class="clsCellNormal">TMAKNC48SG1A<br>TMAKNC48SG1B<br>TMAKNC48SG1C<br>TMAKNC48SG3A<br>TMAKNC48SG3B<br>TMAKNC48SG3C<br>TMAKNC48SG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC48SG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV 2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTC6</td>
+          <td align="" class="clsCellNormal">TMAKNS48SG1A<br>TMAKNS48SG1B<br>TMAKNS48SG1C<br>TMAKNS48SG3A<br>TMAKNS48SG3B<br>TMAKNS48SG3C<br>TMAKNS48SG3D</td>
+          <td align="" class="clsCellNormal">TMAKNS48SG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39170-2GTD6</td>
+          <td align="" class="clsCellNormal">TMAKNS48SG1A<br>TMAKNS48SG1B<br>TMAKNS48SG1C<br>TMAKNS48SG3A<br>TMAKNS48SG3B<br>TMAKNS48SG3C<br>TMAKNS48SG3D</td>
+          <td align="" class="clsCellNormal">TMAKNS48SG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV 2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTE1</td>
+          <td align="" class="clsCellNormal">TMAKNC48NG1A<br>TMAKNC48NG1B<br>TMAKNC48NG1C<br>TMAKNC48NG3A<br>TMAKNC48NG3B<br>TMAKNC48NG3C<br>TMAKNC48NG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC48NG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">ULEV AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTF1</td>
+          <td align="" class="clsCellNormal">TMAKNC48NG1A<br>TMAKNC48NG1B<br>TMAKNC48NG1C<br>TMAKNC48NG3A<br>TMAKNC48NG3B<br>TMAKNC48NG3C<br>TMAKNC48NG3D</td>
+          <td align="" class="clsCellNormal">TMAKNC48NG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV 2WD (20MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTG1</td>
+          <td align="" class="clsCellNormal">TMAKNS48NG1A<br>TMAKNS48NG1B<br>TMAKNS48NG1C<br>TMAKNS48NG3A<br>TMAKNS48NG3B<br>TMAKNS48NG3C<br>TMAKNS48NG3D</td>
+          <td align="" class="clsCellNormal">TMAKNS48NG3E</td>
+        </tr>
+        <tr>
+          <td align="" class="clsCellNormal">SULEV AWD (20MY)</td>
+          <td align="" class="clsCellNormal">39172-2GTH1</td>
+          <td align="" class="clsCellNormal">TMAKNS48NG1A<br>TMAKNS48NG1B<br>TMAKNS48NG1C<br>TMAKNS48NG3A<br>TMAKNS48NG3B<br>TMAKNS48NG3C<br>TMAKNS48NG3D</td>
+          <td align="" class="clsCellNormal">TMAKNS48NG3E</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>If the Automatic ECU Upgrade process fails, <span class="clsEmphBOLD">cycle the ignition key to OFF for at least 30 seconds to reset the control unit </span>
+. Then resume programming using the Manual ECU Upgrade processes.</p>
+    <p>After the ECU Upgrade process shows 100% complete, <span class="clsEmphBOLD">cycle the ignition key again to OFF for at least 30 seconds to reset the control unit </span>
+. This step is important for establishing normal powertrain communication and to prevent system errors.</p><h3>MANUAL MODE PASSWORD INFORMATION TABLE</h3>
+    <a name="S11103723272023031400000"></a><div class="clsTableTitle">MANUAL MODE PASSWORD INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">ECM MENU (#860)</th>
+          <th align="center" class="clsCellNormal">PASSWORD</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 20MY 39122-3LFN0</td>
+          <td align="center" class="clsCellNormal">2230</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 20MY 39132-3LFN0</td>
+          <td align="center" class="clsCellNormal">3231</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 21MY 39122-3LFN1</td>
+          <td align="center" class="clsCellNormal">1223</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 21MY 39132-3LFN1</td>
+          <td align="center" class="clsCellNormal">1323</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 22MY 39122-3LFN2</td>
+          <td align="center" class="clsCellNormal">2232</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">LX2 3.8 GDI 8AT 22MY 39132-3LFN2</td>
+          <td align="center" class="clsCellNormal">3232</td>
+        </tr>
+      </tbody>
+    </table><a name="S29766702252023031400000"></a><div class="clsTableTitle">MANUAL MODE PASSWORD INFORMATION</div><br><table cellspacing="0" class="clsArticleTable">
+      <colgroup></colgroup>
+      <thead>
+        <tr class="clsTblHead">
+          <th align="center" class="clsCellNormal">ECM MENU (#866)</th>
+          <th align="center" class="clsCellNormal">PASSWORD</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.0 T-GDI 8AT 2WD (19MY) 39160-2GTC0/D0</td>
+          <td align="center" class="clsCellNormal">6601</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.0 T-GDI 8AT 2WD (19MY) 39162-2GTC0/D0</td>
+          <td align="center" class="clsCellNormal">6602</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT ULEV 2WD (19MY) 39170-2GTC0/D0</td>
+          <td align="center" class="clsCellNormal">6603</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT SULEV 2WD (19MY) 39170-2GTC5/D5</td>
+          <td align="center" class="clsCellNormal">6604</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT ULEV 2WD (19MY) 39172-2GTE0/F0</td>
+          <td align="center" class="clsCellNormal">6605</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT SULEV 2WD (19MY) 39172-2GTG0/H0</td>
+          <td align="center" class="clsCellNormal">6606</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.0 T-GDI 8AT 2WD (20MY) 39160-2GTC1/D1</td>
+          <td align="center" class="clsCellNormal">6607</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.0 T-GDI 8AT 2WD (20MY) 39162-2GTC1/D1</td>
+          <td align="center" class="clsCellNormal">6608</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT ULEV 2WD (20MY) 39170-2GTC1/D1</td>
+          <td align="center" class="clsCellNormal">6609</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT SULEV 2WD (20MY) 39170-2GTC6/D6</td>
+          <td align="center" class="clsCellNormal">6610</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT ULEV 2WD (20MY) 39172-2GTE1/F1</td>
+          <td align="center" class="clsCellNormal">6611</td>
+        </tr>
+        <tr>
+          <td align="center" class="clsCellNormal">TMa 2.4 GDI 8AT SULEV 2WD (20MY) 39172-2GTG1/H1</td>
+          <td align="center" class="clsCellNormal">6612</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="NOTE"><span class="NOTE_label">
+            NOTE:
+					</span><span>After the ECU update has been completed:<ul class="BULLET">
+          <li>Clear any ECM DTC(s) after the ECU update.</li>
+        </ul><br>Start the engine to confirm proper operation of the vehicle.</span></div>
+  </body>
+</html>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>

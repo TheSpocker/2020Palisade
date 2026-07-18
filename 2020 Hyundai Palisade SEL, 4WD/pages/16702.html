@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Description &amp; Operation: Description — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html">Repair and Diagnosis</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Body%20%26%20Frame/">Body &amp; Frame</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Body%20%26%20Frame/Door%20Locks/">Door Locks</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/16701.html">Immobilizer System</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/16701.html#Description%20%26%20Operation/">Description &amp; Operation</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/16702.html">Description</a></div><div class="main"><h1>Description &amp; Operation: Description</h1><div id="S10827999902022032500000">
+  <p>The immobilizer system will disable the vehicle unless the proper ignition key is used, in addition to the currently available anti-theft systems such as car alarms, the immobilizer system aims to drastically reduce the rate of auto theft.</p>
+  <ol class="ARABICNUM">
+    <li>Transponder (TP) - IMMO ECU Communication<a name="1"></a><table cellspacing="0" class="clsListArticleTable">
+        <colgroup>
+          <col span="1" id="">
+        </colgroup>
+        <tbody>
+          <tr>
+            <td valign="TOP" align="left" class="clsCellNormal">
+              <div class="imageHolder" id="container_G14427753">
+                <div class="imageHeader"><a name="S18174160922022032500000"></a></div><img alt="G14427753" src="../images/G14427753.jpeg" name="G14427753"><span class="imageCourtesyNote">Courtesy of HYUNDAI MOTOR AMERICA</span></div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <p><span class="clsEmphBOLD">TP Read Protocol </span></p>
+      <ol class="ARABICNUM">
+        <li>IMMO_ECU after IGN on (or CPU Reset cancellation) is sent Challenge to TP and confirmed Serial Number and Signature.</li>
+        <li>When response of input transponder is not correct, input is retry.</li>
+        <li>When response of input transponder is correct, The data that calculate Encryption operation in the EEPROM program compared with received data from TP.<p>When Codes is same, input is finished.</p>
+          <p>If the codes are not same, input are continued until when codes are same.</p>
+        </li>
+        <li>If IMMO_ECU EEPROM code is not programming, when correct transponder is inputted (CRC Check OK), input is finished.</li>
+        <li>After IGN1 on (CPU Reset cancellation), IMMO_ECU is reading the maximum 5 times Transponder Code</li>
+        <li>In the IGN1 ON &amp; EMS_state=Lock state, when received ANKNOWLEDGE, TP is re-authenticated<a name="1"></a><table cellspacing="0" class="clsListArticleTable">
+            <colgroup>
+              <col span="1" id="">
+            </colgroup>
+            <tbody>
+              <tr>
+                <td valign="TOP" align="left" class="clsCellNormal">
+                  <div class="imageHolder" id="container_G14427754">
+                    <div class="imageHeader"><a name="S19364101762022032500000"></a></div><img alt="G14427754" src="../images/G14427754.jpeg" name="G14427754"><span class="imageCourtesyNote">Courtesy of HYUNDAI MOTOR AMERICA</span></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </li>
+      </ol>
+    </li>
+    <li>Transponder/IMMO ECU/EMS authentication<a name="1"></a><table cellspacing="0" class="clsListArticleTable">
+        <colgroup>
+          <col span="1" id="">
+        </colgroup>
+        <tbody>
+          <tr>
+            <td valign="TOP" align="left" class="clsCellNormal">
+              <div class="imageHolder" id="container_G14427755">
+                <div class="imageHeader"><a name="S19453683252022032500000"></a></div><img alt="G14427755" src="../images/G14427755.jpeg" name="G14427755"><span class="imageCourtesyNote">Courtesy of HYUNDAI MOTOR AMERICA</span></div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </li>
+  </ol>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>

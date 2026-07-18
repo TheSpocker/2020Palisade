@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>SVM System Input/Output — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html">Repair and Diagnosis</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Accessories%20%26%20Equipment/">Accessories &amp; Equipment</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Accessories%20%26%20Equipment/Drivers%20Assistance%20Systems%20-%20ADAS/">Drivers Assistance Systems - ADAS</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/15918.html">Surround View Monitor (SVM) System</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/15918.html#Schematic%20Diagrams/">Schematic Diagrams</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/15928.html">SVM System Input/Output</a></div><div class="main"><h1>SVM System Input/Output</h1><div id="S09466424342022032500000">
+  <ol class="ARABICNUM">
+    <li>Camera input<a name="1"></a><table cellspacing="0" class="clsListArticleTable">
+        <colgroup>
+          <col span="1" id="COL1" align="center">
+          <col span="1" id="COL2" align="center">
+          <col span="1" id="COL3" align="center">
+        </colgroup>
+        <thead>
+          <tr class="clsTblHead">
+            <th colspan="2" valign="MIDDLE" align="center" class="clsCellNormal">Item</th>
+            <th align="center" class="clsCellNormal">Specification</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td colspan="2" valign="MIDDLE" align="center" class="clsCellNormal">Lens angle of view</td>
+            <td valign="MIDDLE" align="center" class="clsCellNormal">190 degrees</td>
+          </tr>
+          <tr>
+            <td valign="MIDDLE" rowspan="2" align="center" class="clsCellNormal">Angle of view</td>
+            <td valign="MIDDLE" align="center" class="clsCellNormal">Horizontal</td>
+            <td valign="MIDDLE" align="center" class="clsCellNormal">186 degrees</td>
+          </tr>
+          <tr>
+            <td valign="MIDDLE" align="center" class="clsCellNormal">Vertical</td>
+            <td valign="MIDDLE" align="center" class="clsCellNormal">135 degrees</td>
+          </tr>
+          <tr>
+            <td colspan="2" valign="MIDDLE" align="" class="clsCellNormal">Function</td>
+            <td valign="MIDDLE" align="" class="clsCellNormal">Provides the original image of the wide angle image (no additional function)</td>
+          </tr>
+          <tr>
+            <td colspan="2" valign="MIDDLE" align="" class="clsCellNormal">Application location</td>
+            <td valign="MIDDLE" align="" class="clsCellNormal">Same camera applied to the front, rear, left and right</td>
+          </tr>
+        </tbody>
+      </table>
+    </li>
+    <li>SVM image output<p>The SVM unit carries out distortion compensation and video merging on the image from 4 cameras installed around the vehicle, indicates steering interlocking guidelines and others, and outputs them in analog.</p>
+    </li>
+    <li>SVM switch<p>When the switch is ON, this is used as a control input signal that operates the front view mode.</p>
+    </li>
+    <li>Ignition input<p>The SVM unit outputs images only when IGN2 ON. When IGN2 OFF, it is an SVM OFF state, and limits image outputting.</p>
+      <p>SVM unit uses signals inputted through IGN pin or M_CAN communication to determine whether IGN2 is ON or OFF.</p>
+    </li>
+    <li>Output switch indicator lamp<p>SVM units output power through PWM waves from the LED located in the SVM switch to show the user whether the switch has been pressed.</p>
+    </li>
+    <li>Input chassis CAN (C_CAN)<p>The SVM unit uses C_CAN to receive information about the vehicle's condition and to decide whether to carry out main SVM operations.</p>
+    </li>
+    <li>Multimedia CAN input/output (M_CAN)<p>M-CAN signal is changed to C-CAN signal by IGPM (routing function or central gateway) and then SVM unit can use this C-CAN signal.</p>
+      <p>M_CAN to communicate with IGPM to send and receive the following information.</p>
+      <ul class="DASH">
+        <li>Send SVM mode conversion requests for SVM output images (e.g. Navi mode→SVM mode)</li>
+        <li>Send requests for user SVM view conversion</li>
+        <li>Send compensation coordinates for tolerance compensation</li>
+        <li>Send warning messages to be indicated in the AVN</li>
+        <li>Send any user option changes</li>
+      </ul>
+    </li>
+  </ol>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>

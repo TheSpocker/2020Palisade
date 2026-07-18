@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>System Operation Specification — 2020 Hyundai Palisade SEL, 4WD Service Manual ~ LEMON Manuals</title><link rel="stylesheet" href="../style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Repair manual for the 2020 Hyundai Palisade SEL, 4WD, including electrical diagrams, bolt torques, and labor times."></head><body><div class="theme-colors header"><div class="branding"><b>LEMON Manuals</b>: Even more car manuals for everyone: 1960-2025</div><a class="breadcrumb-part" href="../404.html">Home</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">Hyundai</a> &gt;&gt; <a class="breadcrumb-part" href="../404.html">2020</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/1.html">Palisade SEL, 4WD</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html">Repair and Diagnosis</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Accessories%20%26%20Equipment/">Accessories &amp; Equipment</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/2.html#Accessories%20%26%20Equipment/Drivers%20Assistance%20Systems%20-%20ADAS/">Drivers Assistance Systems - ADAS</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23008.html">Parking Distance Warning</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23008.html#Description%20%26%20Operation/">Description &amp; Operation</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23008.html#Description%20%26%20Operation/System%20Configuration/">System Configuration</a> &gt;&gt; <a class="breadcrumb-part" href="../pages/23013.html">System Operation Specification</a></div><div class="main"><h1>System Operation Specification</h1><div id="S00653245252022032500000">
+  <ol class="ARABICNUM">
+    <li>Initial mode - Front sensor<ol class="ARABICNUM">
+        <li>System initializing time is 500 ms after IGN1+ initial D Gear + below 10 Km/h.</li>
+        <li>PDW recognizes LID and sets the sensor ID up during initialization.</li>
+        <li>PDW activates each sensor and then executes the diagnosis after finishing initialization of IPM (IBU).</li>
+        <li>PDW Starting buzzer&quot; is normally worked, when sensor does not send an error message and after finishing error diagnosis.</li>
+        <li>If any failure is received from the any sensors, PDW Starting Buzzer&quot; does not work but the failure alarm is operated for a moment.<p>If you have display option, warning sign is also shown on it.</p>
+        </li>
+        <li>Buzzer for sensor failure is operated once, but display is shown continuously until it is repaired completely.</li>
+        <li>IPM (IBU) memorizes the completed initializing status of front sensor until IGN 1 is OFF. It doesn't activate initializing when next D gear input.</li>
+        <li>In case of PDW SW OFF, system initializing does not be activated.</li>
+        <li>If PDW switch is ON like as below status, it activates initializing.<ul class="DASH">
+            <li>PDW switch OFF when IGN1 is On.</li>
+            <li>PDW switch ON when vehicle speed is below 10 km/h</li>
+          </ul>
+        </li>
+        <li>Initializing has nothing to do with parking brake operation.</li>
+      </ol>
+    </li>
+    <li>Initial mode - Rear sensor<ol class="ARABICNUM">
+        <li>System initializing time is 500 ms after IGN1+ initial R Gear.</li>
+        <li>PDW recognizes LID and sets the sensor ID up during initialization.</li>
+        <li>PDW activates each sensor and then executes the diagnosis after finishing initialization of IPM (IBU).</li>
+        <li>PDW Starting buzzer&quot; is normally worked, when sensor does not send an error message and after finishing error diagnosis.</li>
+        <li>If any failure is received from the any sensors, PDW Starting Buzzer&quot; does not work but the failure alarm is operated for a moment.<p>If you have display option, warning sign is also shown on it.</p>
+        </li>
+        <li>Buzzer for sensor failure is operated once, but display is shown continuously until it is repaired completely.</li>
+        <li>IPM (IBU) memorizes the completed initializing status of rear sensor until IGN 1 is OFF. It doesn't activate initializing when next R gear input.</li>
+        <li>Initializing has nothing to do with parking brake operation.</li>
+      </ol>
+    </li>
+    <li>Normal mode - Front sensor<ol class="ARABICNUM">
+        <li>Lin communication starts and keeps the routine after IGN1 ON+D gear + below 10 km/h.</li>
+        <li>After initializing, the routine starts at once without PDW starting warning sound.</li>
+        <li>Alarms of obstacle consists of 3 level 1, 2, 3 step and 1, 2 alarm sounds intermittently and 3 alarm sounds continuously. 1 level alarm doesn't exist in the front ultrasonic sensor.<ul class="DASH">
+            <li>Type with display<ul class="BULLET">
+                <li>2 level alarm: Display is only operated without alarm.</li>
+                <li>3 level alarm: Alarm + Display</li>
+              </ul>
+            </li>
+            <li>Type without display: Alarm only</li>
+          </ul>
+        </li>
+        <li>In display, the data of each sensor is sent from IPM (IBU) to display, for example cluster. CAN communication is used for transmission and maximum gateway time is 50 ms.</li>
+        <li>The efficient vehicle speed of RPDW operation is under 10 Km/h.</li>
+        <li>It doesn't work at PDW SW OFF.</li>
+        <li>It has nothing to do with parking brake operation.</li>
+        <li>Operation doesn't start or stops at gear N, P.</li>
+      </ol>
+    </li>
+    <li>Normal mode - Rear sensor<ol class="ARABICNUM">
+        <li>Lin communication starts and keeps the routine after IGN1 ON+R gear</li>
+        <li>IBU send a message once to each sensor for operating request to check the initial status of the system and four sensors response at a time. At this time, if there is no problem, the alarm starts after 500 ms of R gear shifting at 300 ms intervals.</li>
+        <li>After initialization, normal mode starts 100 ms later after finishing alarm output.</li>
+        <li>Alarm for obstacles is divided into 3 levels.<p>The first and second are intermittent sound, and the third alarms continuously</p>
+        </li>
+        <li>In display, the data of each sensor is sent from IBU to display, for example Cluster.<p>CAN communication is used for transmission and maximum gateway time is 50 ms.</p>
+        </li>
+        <li>It has nothing to do with vehicle speed.</li>
+        <li>When PDW SW is OFF, if gear R signal is inputted, PDW SW is changed to ON.</li>
+        <li>It has nothing to do with parking brake operation.</li>
+        <li>Operation doesn't start or stops at gear N, P.</li>
+      </ol>
+    </li>
+  </ol>
+</div></div><div class="theme-colors footer"><i>scientia non olet</i> · <a href="../about.html">About LEMON Manuals</a></div><script src="../script.js"></script></body></html>
